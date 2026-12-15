@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e20">
+  <title>SKYRIFT — Free 3D Roguelike Shooter | Play in Your Browser</title>
+  <meta name="description" content="Play SKYRIFT, a free third-person roguelike shooter. Pick a survivor, stack 32 items and defend the sky gates. Loop your run or face the Orrery of Ash.">
+  <meta name="author" content="ImMike">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://immike.github.io/SKYRIFT/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SKYRIFT — Third-Person Roguelike Shooter">
+  <meta property="og:description" content="Three survivors. Five gates. One boss that steals your build. Play free in your desktop browser.">
+  <meta property="og:url" content="https://immike.github.io/SKYRIFT/">
+  <meta property="og:image" content="https://immike.github.io/SKYRIFT/skyrift-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Flare overlooks the floating islands of SKYRIFT at sunset.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SKYRIFT — Play the 3D roguelike shooter">
+  <meta name="twitter:description" content="Stack chain lightning, deploy twin turrets and take your build to the citadel. No install needed.">
+  <meta name="twitter:image" content="https://immike.github.io/SKYRIFT/skyrift-social.jpg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "SKYRIFT",
+      "url": "https://immike.github.io/SKYRIFT/",
+      "image": "https://immike.github.io/SKYRIFT/skyrift-social.jpg",
+      "description": "A single-player 3D roguelike shooter with three survivors, six procedural environments, stackable loot and a three-phase final boss.",
+      "author": {"@type":"Person","name":"ImMike","url":"https://github.com/ImMike"},
+      "genre": ["Third-person shooter","Action roguelike"],
+      "applicationCategory": "GameApplication",
+      "gamePlatform": "Web browser",
+      "playMode": "https://schema.org/SinglePlayer",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {"@type":"Offer","price":"0","priceCurrency":"USD"}
+    }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff542c' d='M22 0H32L9 32H0L15 15H8Z'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-BtV1sJhR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DNUC-FdJ.css">
+</head>
+<body>
+  <canvas id="sky"></canvas>
+  <canvas id="screen"></canvas>
+  <canvas id="ink"></canvas>
+  <div id="shade"></div>
+  <main id="ui" aria-label="SKYRIFT, a third-person roguelike shooter">
+    <noscript>
+      <style>#boot{display:none}main{padding:8vw}</style>
+      <h1>SKYRIFT</h1>
+      <p>Pick a survivor, collect equipment and defend five sky gates in this free, single-player 3D roguelike shooter.</p>
+      <p>Enable JavaScript and hardware acceleration to play, or <a href="https://github.com/ImMike/SKYRIFT">see the screenshots and game guide on GitHub</a>.</p>
+    </noscript>
+  </main>
+  <div id="corner"></div>
+  <div id="boot">INITIALIZING FLIGHT SYSTEMS</div>
+  <template id="logo">
+    <svg class="logo" role="img" aria-label="Skyrift" viewBox="0 0 658 156">
+      <g transform="translate(32 23) skewX(-13)" fill="currentColor">
+        <path d="M87 0H17L1 17V55L14 66H58V82H1V107H72L87 92V53L74 42H30V25H87Z"/>
+        <path d="M97 0H127V41H135L156 0H190L158 53L187 107H151L133 65H127V107H97Z"/>
+        <path d="M193 0H226L241 41L261 0H294L254 68V107H223V68Z"/>
+        <path fill-rule="evenodd" d="M326 0H399L413 14V55L398 69L417 107H382L365 72H356V107H326ZM356 25V48H383V25Z"/>
+        <path d="M426 0H456V107H426Z M468 0H542V25H498V44H535V69H498V107H468Z"/>
+        <path d="M550 0H630V25H605V107H575V25H550Z" transform="translate(-1) scale(.987 1)"/>
+      </g>
+      <path fill="#ff5428" d="M369 0L286 84H308L258 156L349 63H328Z"/>
+    </svg>
+  </template>
+</body>
+</html>
