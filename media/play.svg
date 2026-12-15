@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="64" viewBox="0 0 390 64" role="img" aria-label="Play in browser">
+  <defs>
+    <linearGradient id="sunset">
+      <stop stop-color="#ff4e24"/>
+      <stop offset="1" stop-color="#ff8737"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sunset)" d="M13 0H390L377 64H0Z"/>
+  <path fill="#ffffff38" d="M323 0h8l-13 64h-8zm19 0h8l-13 64h-8zm19 0h8l-13 64h-8z"/>
+  <path fill="#141024" d="M45 19v26l22-13z"/>
+  <text x="87" y="40" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="900" letter-spacing="1.8" fill="#141024">PLAY IN BROWSER</text>
+</svg>

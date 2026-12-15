@@ -1,0 +1,19 @@
+{
+  "name":"skyrift",
+  "description":"A single-player 3D roguelike shooter for the browser, built with Three.js, WebGPU and Web Audio.",
+  "homepage":"https://immike.github.io/SKYRIFT/",
+  "repository":{"type":"git","url":"https://github.com/ImMike/SKYRIFT.git"},
+  "private":true,
+  "type":"module",
+  "scripts":{
+    "dev":"vite --host 127.0.0.1 --port 5198",
+    "build":"vite build --base=./",
+    "preview":"vite preview",
+    "test":"node --test",
+    "screenshots":"node showcase.mjs",
+    "test:browser":"node smoke.mjs && node smoke.mjs webgl rig && node smoke.mjs auto kite",
+    "test:encounters":"node encounters.mjs && node encounters.mjs webgl"
+  },
+  "dependencies":{"three":"0.181.2"},
+  "devDependencies":{"vite":"^7.2.2","playwright":"^1.56.1"}
+}
